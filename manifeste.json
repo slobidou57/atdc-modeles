@@ -2,8 +2,8 @@
   "note": "Archives du copilote à empreinte fixée (atdc-desktop/src/copilote.js) : copie gardée ici (publication « copilote ») et source surveillée chaque nuit. À changer EN MÊME TEMPS que copilote.js (l'essai t1126 compare les deux).",
   "publication": "copilote",
   "archives": [
-    { "nom": "sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8.tar.bz2", "source": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8.tar.bz2", "octets": 487211443,
-      "sha256": ["1495e91b59d7fc53ddca91f3431758ec99f8fa253fdb0e1e851be0f72b14b0f9", "5793d0fd397c5778d2cf2126994d58e9d56b1be7c04d13c7a15bb1b4eafb16bf"], "licence": "CC-BY-4.0 (NVIDIA parakeet-tdt-0.6b-v3, export sherpa-onnx)" },
+    { "nom": "sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8.tar.bz2", "source": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8.tar.bz2", "octets": 488251891,
+      "sha256": ["a2bc508667e1016024d4a335627c1f3d866a0b9e70a2279fed299b18e756e3d1", "1495e91b59d7fc53ddca91f3431758ec99f8fa253fdb0e1e851be0f72b14b0f9","5793d0fd397c5778d2cf2126994d58e9d56b1be7c04d13c7a15bb1b4eafb16bf"], "licence": "CC-BY-4.0 (NVIDIA parakeet-tdt-0.6b-v3, export sherpa-onnx)" },
     { "nom": "sherpa-onnx-nemo-canary-180m-flash-en-es-de-fr-int8.tar.bz2", "source": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-nemo-canary-180m-flash-en-es-de-fr-int8.tar.bz2", "octets": 153692328,
       "sha256": ["7a38ed8b13f014ad632b09ff8d22e0c6f1359dd046af9235d281dfae841b9ab9"], "licence": "CC-BY-4.0 (NVIDIA canary-180m-flash, export sherpa-onnx)" },
     { "nom": "sherpa-onnx-cohere-transcribe-14-lang-int8-2026-04-01.tar.bz2", "source": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-cohere-transcribe-14-lang-int8-2026-04-01.tar.bz2", "octets": 1699791751,
